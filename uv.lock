@@ -297,16 +297,16 @@ requires-dist = [
 
 [[package]]
 name = "pulumi-azure-native"
-version = "3.32.0"
+version = "3.32.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "parver" },
     { name = "pulumi" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e0/f8/8dbc2b8c33ef71e2ff131b6906af304edae32534637d69e2576614330d84/pulumi_azure_native-3.32.0.tar.gz", hash = "sha256:a64ce846f9ffa09d3148a6d13c10dd7626a0da622083bdf7de1c5269019c6d63", size = 12871094, upload-time = "2026-11-19T13:36:56.689Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/43/476d34860f6ebe31acf598a39198e4a1aafa59ce98e6274db6d72ad618c6/pulumi_azure_native-3.32.2.tar.gz", hash = "sha256:b86e63cb34231592f52d471affe9897fd303e2403113318a103429690ddea1ea", size = 12870687, upload-time = "2026-12-14T22:23:33.751Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/2b/15/a2d719b3a00a943a555ddca06d7b392a9c5055544afca631e67b255e5d31/pulumi_azure_native-3.32.0-py3-none-any.whl", hash = "sha256:ddaf376141e27a2c1425368e22548e2882c57efbf327408a1921b281b52fc9b8", size = 21642288, upload-time = "2026-11-19T13:36:53.222Z" },
+    { url = "https://files.pythonhosted.org/packages/6c/c3/53814e05c0a55ee672f145f21ddd9112854ae1e6aa419cb2b84119dffbed/pulumi_azure_native-3.32.2-py3-none-any.whl", hash = "sha256:3f75279807eeea2c343eb21a726867139789e77135756d9bd6a57aebb498fb24", size = 21644061, upload-time = "2026-12-14T22:23:29.96Z" },
 ]
 
 [[package]]
